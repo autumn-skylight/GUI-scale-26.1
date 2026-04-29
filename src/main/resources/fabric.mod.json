@@ -4,9 +4,7 @@
   "version": "${version}",
   "name": "GUI scale Mod",
   "description": "GUI Scale adds a seperate UI scale slider for menus",
-  "authors": [
-    "Someaddons"
-  ],
+  "authors": ["Someaddons autumn_skylight"],
   "contact": {
     "homepage": "",
     "sources": ""
@@ -17,19 +15,15 @@
 
   "environment": "*",
   "entrypoints": {
-    "main": [
-      "com.screenscale.ScreenScale"
-    ]
+    "main": ["com.screenscale.ScreenScale"]
   },
-  "mixins": [
-    "guiscale.mixins.json"
-  ],
+  "mixins": ["guiscale.mixins.json"],
   "accessWidener": "guiscale.accessWidener",
   "depends": {
-    "fabricloader": ">=0.11.3",
+    "fabricloader": ">=0.19.2",
     "fabric": "*",
-    "minecraft": "1.20.x",
-    "cupboard": ">=1.20.1-1.5",
+    "minecraft": "1.26.1",
+    "cupboard": ">=26.1.2-1.5",
     "java": ">=17"
   },
   "suggests": {
